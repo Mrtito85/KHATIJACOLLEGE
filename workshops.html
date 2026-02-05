@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshops & Events | AI Khadija Computer & Technical College</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.svg" alt="AI Khadija Logo" class="logo-img">
+                <div class="logo-text">AI KHADIJA <span>COLLEGE</span></div>
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                    <li><a href="workshops.html" class="active">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html" class="btn btn-primary" style="padding: 8px 20px;">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container" style="padding-top: 150px; padding-bottom: 50px; text-align: center;">
+        <h1 class="animate-fade-up">Workshops & <span class="text-gradient">Events</span></h1>
+        <p class="animate-fade-up" style="color: var(--text-muted); max-width: 600px; margin: 10px auto;">Connect,
+            Learn, and Grow with our community events.</p>
+    </section>
+
+    <section class="container" style="margin-bottom: 100px;">
+        <!-- Event 1 -->
+        <div
+            style="background: var(--secondary-bg); border-radius: 15px; padding: 30px; margin-bottom: 30px; border-left: 5px solid var(--accent-electric-blue); display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Intro to AI & Python</h3>
+                <span
+                    style="background: var(--accent-purple); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; margin-right: 10px;">Workshop</span>
+                <span style="color: var(--text-muted); font-size: 0.9rem;"><i class="far fa-calendar-alt"></i> Next
+                    Saturday, 10:00 AM</span>
+                <p style="color: var(--text-muted); margin-top: 15px;">A free introductory workshop for beginners to
+                    understand the basics of Artificial Intelligence and Python programming.</p>
+            </div>
+            <div>
+                <a href="#" class="btn btn-primary">Register Free</a>
+            </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div
+            style="background: var(--secondary-bg); border-radius: 15px; padding: 30px; margin-bottom: 30px; border-left: 5px solid var(--accent-purple); display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Future of Agentic AI</h3>
+                <span
+                    style="background: var(--accent-electric-blue); color: black; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; margin-right: 10px;">Seminar</span>
+                <span style="color: var(--text-muted); font-size: 0.9rem;"><i class="far fa-calendar-alt"></i> Nov 25th,
+                    2:00 PM</span>
+                <p style="color: var(--text-muted); margin-top: 15px;">An expert talk on how Autonomous Agents are
+                    reshaping software development and industries.</p>
+            </div>
+            <div>
+                <a href="#" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div
+            style="background: var(--secondary-bg); border-radius: 15px; padding: 30px; margin-bottom: 30px; border-left: 5px solid #ff0055; display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Summer Coding Bootcamp</h3>
+                <span
+                    style="background: #ff0055; color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; margin-right: 10px;">Bootcamp</span>
+                <span style="color: var(--text-muted); font-size: 0.9rem;"><i class="far fa-calendar-alt"></i> Starts
+                    June 1st</span>
+                <p style="color: var(--text-muted); margin-top: 15px;">Intensive 3-month bootcamp for Full Stack Web
+                    Development with AI integration.</p>
+            </div>
+            <div>
+                <a href="#" class="btn btn-secondary">View Details</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">AI KHADIJA <span class="text-gradient">COLLEGE</span></div>
+                    <p style="color: var(--text-muted);">Main Stop Barkat Town, Shahdara<br>Lahore, Pakistan</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">AI Automation</a></li>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Agentic AI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="register.html">Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 AI Khadija Computer & Technical College. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

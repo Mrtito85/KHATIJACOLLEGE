@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | AI Khadija Computer & Technical College</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.svg" alt="AI Khadija Logo" class="logo-img">
+                <div class="logo-text">AI KHADIJA <span>COLLEGE</span></div>
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                    <li><a href="workshops.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html" class="btn btn-primary" style="padding: 8px 20px;">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="container" style="padding-top: 150px; padding-bottom: 50px; text-align: center;">
+        <h1 class="animate-fade-up">Our <span class="text-gradient">Programs</span></h1>
+        <p class="animate-fade-up" style="color: var(--text-muted); max-width: 600px; margin: 10px auto;">Master the
+            skills that will define the future. Our curriculum is designed to make you an expert in the age of AI.</p>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="container" style="margin-bottom: 100px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 30px;">
+
+            <!-- Course 1 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: transform 0.3s ease;">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #1a0b2e, #2E1A47); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-brain fa-4x" style="color: var(--accent-electric-blue);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>Artificial Intelligence Fundamentals</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Understand the core concepts of AI, Machine
+                        Learning, and Neural Networks. The perfect starting point.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #0b0216, #15052d); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-cogs fa-4x" style="color: var(--accent-purple);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>AI Automation & Workflow</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Learn to automate complex business processes
+                        using the latest AI tools and scripting.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #1a0b2e, #3a0ca3); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-robot fa-4x" style="color: var(--accent-electric-blue);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>Agentic AI Systems</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Build autonomous AI agents that can plan,
+                        reason, and execute tasks independently.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #0b0216, #240046); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-globe fa-4x" style="color: var(--accent-purple);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>AI-Based Web Development</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Next-gen web dev using AI assistants to build
+                        faster, smarter, and more dynamic websites.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #1a0b2e, #2E1A47); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-gamepad fa-4x" style="color: var(--accent-electric-blue);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>AI-Powered Game Dev</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Create intelligent NPCs and dynamic game worlds
+                        using Unity/Unreal and AI integration.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; border: 1px solid rgba(255,255,255,0.05); overflow: hidden;">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #0b0216, #15052d); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-vr-cardboard fa-4x" style="color: var(--accent-purple);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>Virtual Reality (VR)</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Dive into immersive tech. Build VR experiences
+                        for education, gaming, and enterprise.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 7 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; border: 1px solid rgba(255,255,255,0.05); overflow: hidden;">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #1a0b2e, #3a0ca3); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-mobile-alt fa-4x" style="color: var(--accent-electric-blue);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>Mobile App Development</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Build modern iOS and Android apps integrated
+                        with AI features.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Course 8 -->
+            <div class="course-card"
+                style="background: var(--secondary-bg); border-radius: 15px; border: 1px solid rgba(255,255,255,0.05); overflow: hidden;">
+                <div
+                    style="height: 200px; background: linear-gradient(45deg, #0b0216, #240046); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-magic fa-4x" style="color: var(--accent-purple);"></i>
+                </div>
+                <div style="padding: 30px;">
+                    <h3>No-Code / Low-Code AI</h3>
+                    <p style="color: var(--text-muted); margin: 15px 0;">Build powerful applications without writing
+                        extensive code. Perfect for entrepreneurs.</p>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">View Details</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">AI KHADIJA <span class="text-gradient">COLLEGE</span></div>
+                    <p style="color: var(--text-muted);">Main Stop Barkat Town, Shahdara<br>Lahore, Pakistan</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="margin-right: 15px; color: var(--text-main);"><i
+                                class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" style="margin-right: 15px; color: var(--text-main);"><i
+                                class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" style="color: var(--text-main);"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">AI Automation</a></li>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Agentic AI</a></li>
+                        <li><a href="courses.html">Mobile Apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="workshops.html">Workshops</a></li>
+                        <li><a href="register.html">Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 AI Khadija Computer & Technical College. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

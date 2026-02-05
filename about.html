@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AI Khadija Computer & Technical College</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.svg" alt="AI Khadija Logo" class="logo-img">
+                <div class="logo-text">AI KHADIJA <span>COLLEGE</span></div>
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                    <li><a href="workshops.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html" class="btn btn-primary" style="padding: 8px 20px;">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container" style="padding-top: 150px; padding-bottom: 50px; text-align: center;">
+        <h1 class="animate-fade-up">About <span class="text-gradient">Us</span></h1>
+    </section>
+
+    <section class="container"
+        style="display: flex; flex-wrap: wrap; align-items: center; gap: 50px; margin-bottom: 100px;">
+        <div style="flex: 1; min-width: 300px;">
+            <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 20px; line-height: 1.8;">
+                <strong style="color: var(--text-main);">AI Khadija Computer & Technical College</strong> is a premier
+                institute located in Shahdara, Lahore, dedicated to shaping the next generation of tech leaders. We
+                believe that Artificial Intelligence is not just a subject but a transformative force that will redefine
+                every industry.
+            </p>
+            <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 20px; line-height: 1.8;">
+                Our mission is to bridge the gap between traditional education and the rapidly evolving demands of the
+                global tech market. By focusing on <strong>Agentic AI, Automation, and Immersive Technologies</strong>,
+                we ensure our students are not just consumers of technology, but creators of it.
+            </p>
+            <ul style="margin-top: 30px;">
+                <li style="margin-bottom: 15px; display: flex; align-items: center;">
+                    <i class="fas fa-check-circle" style="color: var(--accent-electric-blue); margin-right: 10px;"></i>
+                    Industry-Relevant Curriculum
+                </li>
+                <li style="margin-bottom: 15px; display: flex; align-items: center;">
+                    <i class="fas fa-check-circle" style="color: var(--accent-electric-blue); margin-right: 10px;"></i>
+                    AI-First Education Model
+                </li>
+                <li style="margin-bottom: 15px; display: flex; align-items: center;">
+                    <i class="fas fa-check-circle" style="color: var(--accent-electric-blue); margin-right: 10px;"></i>
+                    Project-Based Learning
+                </li>
+            </ul>
+        </div>
+        <div style="flex: 1; min-width: 300px;">
+            <div
+                style="background: var(--secondary-bg); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-university fa-5x"
+                    style="color: var(--accent-purple); display: block; margin-bottom: 20px;"></i>
+                <h3 style="margin-bottom: 15px;">Who Can Join?</h3>
+                <p style="color: var(--text-muted); margin-bottom: 10px;">• School & College Students</p>
+                <p style="color: var(--text-muted); margin-bottom: 10px;">• Beginners (No coding background required)
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 10px;">• Developers & Professionals upgrading skills
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">• Anyone passionate about tech</p>
+                <a href="register.html" class="btn btn-primary"
+                    style="width: 100%; text-align: center; display: block;">Apply Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">AI KHADIJA <span class="text-gradient">COLLEGE</span></div>
+                    <p style="color: var(--text-muted);">Main Stop Barkat Town, Shahdara<br>Lahore, Pakistan</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">AI Automation</a></li>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Agentic AI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="register.html">Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 AI Khadija Computer & Technical College. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AI Khadija Computer & Technical College</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.svg" alt="AI Khadija Logo" class="logo-img">
+                <div class="logo-text">AI KHADIJA <span>COLLEGE</span></div>
+            </a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                    <li><a href="workshops.html">Events</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="register.html" class="btn btn-primary" style="padding: 8px 20px;">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container" style="padding-top: 150px; padding-bottom: 50px; text-align: center;">
+        <h1 class="animate-fade-up">Get in <span class="text-gradient">Touch</span></h1>
+        <p class="animate-fade-up" style="color: var(--text-muted); max-width: 600px; margin: 10px auto;">Have
+            questions? We are here to help you start your journey.</p>
+    </section>
+
+    <section class="container" style="margin-bottom: 100px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+
+            <!-- Contact Info -->
+            <div>
+                <div style="margin-bottom: 40px;">
+                    <h3 style="margin-bottom: 20px; display: flex; align-items: center;">
+                        <i class="fas fa-map-marker-alt"
+                            style="color: var(--accent-electric-blue); margin-right: 15px;"></i> Visit Us
+                    </h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem;">
+                        <strong>AI Khadija Computer & Technical College</strong><br>
+                        Main Stop Barkat Town, Shahdara<br>
+                        Lahore, Pakistan
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 40px;">
+                    <h3 style="margin-bottom: 20px; display: flex; align-items: center;">
+                        <i class="fas fa-phone-alt" style="color: var(--accent-electric-blue); margin-right: 15px;"></i>
+                        Call Us
+                    </h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem;">
+                        <a href="tel:03084531561" style="color: var(--text-muted);">0308 4531561</a>
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 40px;">
+                    <h3 style="margin-bottom: 20px; display: flex; align-items: center;">
+                        <i class="fas fa-envelope" style="color: var(--accent-electric-blue); margin-right: 15px;"></i>
+                        Email Us
+                    </h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem;">
+                        <a href="mailto:info@aikhadija.edu.pk"
+                            style="color: var(--text-muted);">info@aikhadija.edu.pk</a>
+                    </p>
+                </div>
+
+                <!-- Google Map Placeholder -->
+                <div style="width: 100%; height: 300px; background: #222; border-radius: 15px; overflow: hidden;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13596.536979207038!2d74.28318725!3d31.6218776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39191c2f00000001%3A0x123456789abcdef!2sShahdara%20Town%2C%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div>
+                <form
+                    style="background: var(--secondary-bg); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05);">
+                    <h3 style="margin-bottom: 30px;">Send a Message</h3>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 10px; color: var(--text-muted);">Name</label>
+                        <input type="text"
+                            style="width: 100%; padding: 15px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-body);">
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 10px; color: var(--text-muted);">Email</label>
+                        <input type="email"
+                            style="width: 100%; padding: 15px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-body);">
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 10px; color: var(--text-muted);">Subject</label>
+                        <select
+                            style="width: 100%; padding: 15px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-body);">
+                            <option>Admissions Inquiry</option>
+                            <option>Course Details</option>
+                            <option>Partnership</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <label style="display: block; margin-bottom: 10px; color: var(--text-muted);">Message</label>
+                        <textarea rows="5"
+                            style="width: 100%; padding: 15px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-body);"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">AI KHADIJA <span class="text-gradient">COLLEGE</span></div>
+                    <p style="color: var(--text-muted);">Main Stop Barkat Town, Shahdara<br>Lahore, Pakistan<br>
+                        <strong style="color: var(--accent-electric-blue); font-weight: 600;">Call Us:</strong> 0308
+                        4531561
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">AI Automation</a></li>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Agentic AI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="register.html">Admissions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 AI Khadija Computer & Technical College. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
